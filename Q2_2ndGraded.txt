@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Minecraft Overworld</title>
+  <title>Minecraft: The Overworld</title>
   <style>
     body {
       font-family: 'Segoe UI', sans-serif;
@@ -107,9 +107,9 @@
 <body>
   <header>
     <nav>
-      <a href="#">Home</a>
-      <a href="#">Nether</a>
-      <a href="#">The End</a>
+      <a>Home</a>
+      <a href="add your Nether link here">Nether</a>
+      <a href="add your End link here ">The End</a>
     </nav>
 
     <div class="banner">
